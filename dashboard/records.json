@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-11-28T11:23:04.050922",
+  "fetched_at": "2026-11-29T11:31:58.505417",
   "source": "Harris County Clerk FTP + HCAD",
   "date_range": {
-    "start": "2026-11-25",
-    "end": "2026-11-28"
+    "start": "2026-11-26",
+    "end": "2026-11-29"
   },
   "total": 783,
   "with_address": 540,
